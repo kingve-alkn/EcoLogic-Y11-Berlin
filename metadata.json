@@ -1,0 +1,6 @@
+{
+  "name": "EcoLogic: Pemilahan Sampah & Aksi SDGs",
+  "description": "Aplikasi edukasi eco-tech interaktif untuk siswa SMA: game pemilahan sampah 5 kategori, simulasi studi kasus SDGs dengan Mentor AI, dan pustaka cerdas 5R serta kode resin plastik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
